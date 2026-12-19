@@ -1,0 +1,106 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.buildlog/
+.history
+.svn/
+migrate_working_dir/
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# The .vscode folder contains launch configuration and tasks you configure in
+# VS Code which you may wish to be included in version control, so this line
+# is commented out by default.
+#.vscode/
+
+# Flutter/Dart/Pub related
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+
+# Symbolication related
+app.*.symbols
+
+# Obfuscation related
+app.*.map.json
+
+# Android Studio will place build artifacts here
+/android/app/debug
+/android/app/profile
+/android/app/release
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Firebase private credentials
+*firebase-adminsdk*.json
+*service-account*.json
+*serviceAccountKey*.json
+
+# Android signing credentials
+key.properties
+*.jks
+*.keystore
+
+# Private keys and certificates
+*.pem
+*.p12
+*.pfx
+
+# Compiled application packages
+*.apk
+*.aab
+*.ipa
+
+# Database backups and exports
+*.db
+*.sqlite
+*.sqlite3
+/backups/
+/database_exports/
+
+# Firebase project-specific configuration
+/lib/firebase_options.dart
+**/google-services.json
+**/GoogleService-Info.plist
+
+# Firebase Android configuration
+**/google-services.json
+
+**/GoogleService-Info.plist
+
+# Firebase project association
+/.firebaserc
+
+# Firebase deployment configuration
+/firebase.json
+
+# Cloud Functions dependencies and local files
+**/node_modules/
+.firebase/
+firebase-debug*.log
+**/*.local
+
+# Unused Firebase Cloud Functions scaffold
+/functions/
+
+# Local editor settings
+/.vscode/
+
+# Previous academic README
+/README.txt
